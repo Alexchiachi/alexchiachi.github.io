@@ -7,6 +7,7 @@ happy 轉為私人後，免費方案不能再用它的 GitHub Pages，所以舊�
 
 - `happy/`：每個舊頁面一個轉址小檔，canonical 指向新網址，導向時保留 `?查詢字串` 與 `#錨點`，沒有 JS 時用 meta refresh。
 - `Dao-Is-Simple-The-Open-System-Series-/`、`happytable-digital/`：兩個已下架舊站的轉址（2026-12-24 手寫）。那兩個倉庫轉為私人後，舊網址才會由這裡接手。
+- `daoissimple/`：舊站「深山的幸福道場」首頁與 8 篇長文（繁、簡），導到官網首頁與幸福誌的同一篇。
 - `404.html`：其他舊網址（圖片、PDF、打錯的網址）依路徑導到新網站同一個位置（去掉 `/happy/` 與 `.html`）。
 - `index.html`：帳號首頁 `alexchiachi.github.io/` 導到 daoissimple.com。
 
