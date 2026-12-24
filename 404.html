@@ -6,6 +6,11 @@
 <script>
 (function () {
   var path = location.pathname;
+  // 金融一百零八講：整站搬到子網域，路徑不變
+  if (path.indexOf("/dao-finance-108/") === 0) {
+    location.replace("https://finance.daoissimple.com/" + path.slice("/dao-finance-108/".length) + location.search + location.hash);
+    return;
+  }
   // 已下架的舊站：底下任何網址都帶到官網對應的那一頁
   var moved = {
     "/dao-is-simple-the-open-system-series-": "executive",
